@@ -1,0 +1,14 @@
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\bin\Debug\net10.0\MeuCinema.exe
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\bin\Debug\net10.0\MeuCinema.deps.json
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\bin\Debug\net10.0\MeuCinema.runtimeconfig.json
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\bin\Debug\net10.0\MeuCinema.dll
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\bin\Debug\net10.0\MeuCinema.pdb
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\obj\Debug\net10.0\MeuCinema.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\obj\Debug\net10.0\MeuCinema.AssemblyInfoInputs.cache
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\obj\Debug\net10.0\MeuCinema.AssemblyInfo.cs
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\obj\Debug\net10.0\MeuCinema.csproj.CoreCompileInputs.cache
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\obj\Debug\net10.0\MeuCinema.dll
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\obj\Debug\net10.0\refint\MeuCinema.dll
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\obj\Debug\net10.0\MeuCinema.pdb
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\obj\Debug\net10.0\MeuCinema.genruntimeconfig.cache
+C:\Users\melan\OneDrive\Área de Trabalho\Faculdade\MeuCinema\obj\Debug\net10.0\ref\MeuCinema.dll
